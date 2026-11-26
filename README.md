@@ -34,6 +34,8 @@ C++
 - Characters & Strings
 - Pointers
 - References
+- Dynamic Memory
+- Function Parameters
 
 ### STL
 - Templates
@@ -67,45 +69,36 @@ C++
 
 ## Current Focus
 
-**OOP Strengthening**
+**C++ Memory & OOP Foundations**
 
 Currently working on:
-- Copy semantics
-- Deep copy and shallow copy
-- Copy constructors
-- Copy assignment operators
-- Self-assignment protection
-- Resource management
-- Dynamic memory ownership
-- Destructors and resource release
-- Move semantics
-- Move constructors
-- Move assignment operators
-- Ownership transfer
-- Moved-from object state
-- Independent implementation
-- Testing and debugging
+- Pointers and references
+- Pointer vs reference behavior
+- `nullptr`
+- Stack and heap memory
+- Dynamic memory with `new` and `delete`
+- Object lifetime and dangling pointers
+- Pass by value, pointer, and reference
+- Connecting pointers to data structures such as binary trees
+- OOP fundamentals
 
 ---
 
 ## Latest Learning Log
 
-### November 2, 2026 — Rule of Five: IntArray
+### November 26, 2026 — Pointers, References & Memory
 
-- Implemented a new resource-owning `IntArray` class using dynamically allocated integer arrays.
-- Implemented a constructor for dynamic memory allocation and a destructor for resource cleanup using `delete[]`.
-- Implemented a copy constructor with independent memory allocation and element-by-element copying.
-- Verified deep-copy independence by modifying the copied object without affecting the original.
-- Implemented copy assignment with self-assignment protection, existing-resource cleanup, and deep copying.
-- Tested copy assignment between objects with different array sizes.
-- Verified self-assignment and preservation of the original object.
-- Implemented a move constructor that transfers the existing allocation without copying elements.
-- Ensured moved-from objects enter a valid empty state (`nullptr`, size `0`).
-- Implemented move assignment with self-move protection, destination-resource cleanup, and ownership transfer.
-- Tested move construction and move assignment using actual array data.
-- Verified self-move assignment and preservation of the object's contents.
-- Tested resource ownership and destruction behavior across copy and move operations.
-- Compiled and executed the implementation with AddressSanitizer to check for memory errors.
+- Practiced pointer fundamentals using addresses and dereferencing.
+- Demonstrated how pointers can modify the original variable.
+- Practiced references as aliases for existing variables.
+- Compared pointer reassignment with reference behavior.
+- Practiced `nullptr` and safe pointer checks.
+- Explored stack and heap memory.
+- Practiced dynamic memory allocation with `new` and release with `delete`.
+- Reviewed object lifetime and dangling pointers.
+- Connected pointer concepts to binary tree child pointers and `nullptr`.
+- Practiced pass by value, pass by pointer, and pass by reference.
+- Implemented and tested the concepts in a dedicated practice file.
 
 ---
 
@@ -129,4 +122,4 @@ Build strong C++ fundamentals, write clean and maintainable code, and develop th
 
 ---
 
-⭐ Consistency over intensity. Deep understanding matters more than the number of topics completed.
+Consistency over intensity. Deep understanding matters more than the number of topics completed.
