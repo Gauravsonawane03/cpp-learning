@@ -69,36 +69,32 @@ C++
 
 ## Current Focus
 
-**C++ Memory & OOP Foundations**
+**C++ OOP Foundations**
 
 Currently working on:
-- Pointers and references
-- Pointer vs reference behavior
-- `nullptr`
-- Stack and heap memory
-- Dynamic memory with `new` and `delete`
-- Object lifetime and dangling pointers
-- Pass by value, pointer, and reference
-- Connecting pointers to data structures such as binary trees
-- OOP fundamentals
+- Classes and objects
+- `public` and `private`
+- Encapsulation
+- Default and parameterized constructors
+- `this` pointer
+- Member functions
+- Controlled object state
+- Connecting OOP concepts with `TreeNode` and pointers
 
 ---
 
 ## Latest Learning Log
 
-### November 26, 2026 — Pointers, References & Memory
+### November 28, 2026 — OOP Foundations
 
-- Practiced pointer fundamentals using addresses and dereferencing.
-- Demonstrated how pointers can modify the original variable.
-- Practiced references as aliases for existing variables.
-- Compared pointer reassignment with reference behavior.
-- Practiced `nullptr` and safe pointer checks.
-- Explored stack and heap memory.
-- Practiced dynamic memory allocation with `new` and release with `delete`.
-- Reviewed object lifetime and dangling pointers.
-- Connected pointer concepts to binary tree child pointers and `nullptr`.
-- Practiced pass by value, pass by pointer, and pass by reference.
-- Implemented and tested the concepts in a dedicated practice file.
+- Reviewed classes and objects.
+- Practiced `public` and `private` access control.
+- Reviewed encapsulation and controlled access to private data.
+- Practiced default and parameterized constructors.
+- Reviewed the `this` pointer and current-object access.
+- Extended and tested a `BankAccount` class.
+- Tested object construction, deposits, withdrawals, balance access, and validation.
+- Connected OOP concepts with the `TreeNode` structure used in binary trees.
 
 ---
 

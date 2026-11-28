@@ -6,6 +6,9 @@ private:
     int balance;
 
 public:
+    bank() : balance(0){
+
+    }
     bank(int initialBalance) : balance(initialBalance)
     {
     }
@@ -45,9 +48,11 @@ public:
 int main()
 {
     bank customer1(50);
+    bank customer2;
     cout << "Balance after deposite: $" << customer1.deposit(-40) << endl;
     cout << "Balance after withdrawl: $" << customer1.withdraw(-100) << endl;
     cout << "balance after next withdrawl: $" << customer1.withdraw(1) << endl;
     cout << "Remaining Balance: $" << customer1.getBalance() << endl;
+    cout <<"balance of customer 2: $" <<customer2.getBalance() << endl;
     return 0;
 }
