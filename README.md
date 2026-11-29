@@ -26,6 +26,7 @@ C++
 ## Progress
 
 ### Foundations
+
 - C++ Basics
 - Statements & Operators
 - Control Flow
@@ -38,6 +39,7 @@ C++
 - Function Parameters
 
 ### STL
+
 - Templates
 - `std::array`
 - `std::vector`
@@ -54,6 +56,7 @@ C++
 - `std::unordered_set`
 
 ### OOP
+
 - Classes & Objects
 - Constructors
 - Encapsulation
@@ -72,6 +75,7 @@ C++
 **C++ OOP Foundations**
 
 Currently working on:
+
 - Classes and objects
 - `public` and `private`
 - Encapsulation
@@ -79,22 +83,26 @@ Currently working on:
 - `this` pointer
 - Member functions
 - Controlled object state
+- Composition
+- Inheritance
+- Base and derived classes
 - Connecting OOP concepts with `TreeNode` and pointers
 
 ---
 
 ## Latest Learning Log
 
-### November 28, 2026 — OOP Foundations
+### November 29, 2026 — OOP Composition & Inheritance
 
-- Reviewed classes and objects.
-- Practiced `public` and `private` access control.
-- Reviewed encapsulation and controlled access to private data.
-- Practiced default and parameterized constructors.
-- Reviewed the `this` pointer and current-object access.
-- Extended and tested a `BankAccount` class.
-- Tested object construction, deposits, withdrawals, balance access, and validation.
-- Connected OOP concepts with the `TreeNode` structure used in binary trees.
+- Learned composition and the **HAS-A** relationship.
+- Practiced using one class as a member of another class.
+- Learned inheritance and the **IS-A** relationship.
+- Practiced base and derived classes.
+- Implemented a `Vehicle` base class and `Car` derived class.
+- Used inherited functionality from the base class.
+- Added class-specific behavior to the derived class.
+- Tested the inheritance example successfully.
+- Compared composition and inheritance and identified when each relationship applies.
 
 ---
 
