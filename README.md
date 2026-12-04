@@ -43,12 +43,20 @@ C++
 - Templates
 - `std::array`
 - `std::vector`
+- Vector insertion, deletion, indexing and iteration
+- Vector size and capacity
 - Iterators
 - STL Algorithms
+- `std::string`
+- String manipulation, searching and substring extraction
+- `std::pair`
+- Vectors of pairs
 - `std::deque`
 - `std::list`
 - `std::stack`
+- Stack operations and LIFO behavior
 - `std::queue`
+- Queue operations and FIFO behavior
 - `std::priority_queue`
 - `std::set`
 - `std::map`
@@ -101,24 +109,82 @@ Currently working on:
 
 ## Latest Learning Log
 
-### December 2, 2026 — Polymorphism
+### December 4, 2026 — C++ STL Foundation
 
-- Reviewed the core concept of polymorphism and its role in object-oriented programming.
-- Distinguished compile-time polymorphism from runtime polymorphism.
-- Practiced function overloading as an example of compile-time polymorphism.
-- Practiced function overriding as part of runtime polymorphism.
-- Implemented runtime polymorphism using a base-class pointer referring to a derived object.
-- Used `virtual` functions to enable runtime dispatch.
-- Observed the difference in behavior when `virtual` was removed.
-- Understood that the pointer can have a base-class type while referring to a derived-class object.
-- Practiced the relationship between `virtual` and `override`.
-- Implemented and tested a virtual destructor.
-- Observed the destruction order when deleting a derived object through a base-class pointer.
-- Understood why a polymorphic base class should have a virtual destructor when derived objects may be deleted through base pointers.
-- Reconstructed the polymorphism pattern from memory using `Shape`, `Circle`, and `Rectangle`.
-- Combined runtime overriding with function overloading in the reconstruction.
-- Practiced dynamic allocation and proper deletion of polymorphic objects.
-- Tested the implementations successfully.
+Covered five important STL components through explanations, reasoning exercises, and independent C++ implementations.
+
+**1. `std::vector`**
+
+- Reviewed dynamic arrays and their purpose.
+- Practiced declaration and initialization.
+- Implemented insertion using `push_back()` and `insert()`.
+- Practiced deletion using `pop_back()` and `erase()`.
+- Accessed elements using indexing.
+- Practiced index-based iteration and range-based iteration.
+- Understood the difference between `size()` and `capacity()`.
+- Learned why `push_back()` has amortized O(1) complexity.
+- Reviewed the time complexity of common vector operations.
+
+**2. `std::string`**
+
+- Reviewed string declaration and initialization.
+- Practiced character access using indexing, `front()` and `back()`.
+- Implemented string modification using `append()` and `push_back()`.
+- Practiced `pop_back()`, `erase()` and `substr()`.
+- Used `find()` to locate substrings.
+- Understood the difference between `erase()` and `substr()`.
+- Learned that `find()` returns `string::npos` when a match is not found.
+- Practiced index-based string iteration.
+- Reviewed the time complexity of common string operations.
+
+**3. `std::pair`**
+
+- Learned how pairs store two related values.
+- Practiced pair declaration and initialization.
+- Accessed values using `.first` and `.second`.
+- Implemented iteration over a `vector<pair<int, int>>`.
+- Calculated the sum of second values across pairs.
+- Connected pairs with common DSA use cases such as coordinates and value-index relationships.
+
+**4. `std::stack`**
+
+- Reviewed LIFO (Last In, First Out) behavior.
+- Practiced declaration using `stack<int>`.
+- Implemented `push()`, `pop()` and `top()`.
+- Used `size()` and `empty()`.
+- Understood why stack does not provide indexing or normal iteration.
+- Practiced tracing stack operations and element order.
+
+**5. `std::queue`**
+
+- Reviewed FIFO (First In, First Out) behavior.
+- Practiced declaration using `queue<int>`.
+- Implemented `push()` and `pop()`.
+- Accessed elements using `front()` and `back()`.
+- Used `size()` and `empty()`.
+- Practiced tracing queue operations and element order.
+- Understood why queue does not provide indexing or normal iteration.
+
+**Implementation and Practice**
+
+Created and executed five independent C++ practice programs:
+
+- `vector_practice.cpp`
+- `string_practice.cpp`
+- `pair_practice.cpp`
+- `stack_practice.cpp`
+- `queue_practice.cpp`
+
+All five programs were implemented and their outputs were checked successfully.
+
+**Learning Outcome**
+
+- Practiced common STL declarations, operations and access patterns.
+- Developed an initial understanding of the time complexity of common operations.
+- Connected STL containers with their practical applications in DSA.
+- Reinforced the difference between sequential containers, pairs, and restricted-access containers such as stacks and queues.
+
+These topics have completed their initial guided practice. Independent problem-solving and retention will be reinforced through future DSA exercises.
 
 ---
 
