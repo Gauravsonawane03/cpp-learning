@@ -109,82 +109,54 @@ Currently working on:
 
 ## Latest Learning Log
 
-### December 4, 2026 — C++ STL Foundation
+### December 6, 2026 — STL Hashing and `std::unordered_map`
 
-Covered five important STL components through explanations, reasoning exercises, and independent C++ implementations.
+Practised frequency counting using `std::unordered_map` through implementation, debugging, and test cases.
 
-**1. `std::vector`**
+**1. Frequency Counting**
 
-- Reviewed dynamic arrays and their purpose.
-- Practiced declaration and initialization.
-- Implemented insertion using `push_back()` and `insert()`.
-- Practiced deletion using `pop_back()` and `erase()`.
-- Accessed elements using indexing.
-- Practiced index-based iteration and range-based iteration.
-- Understood the difference between `size()` and `capacity()`.
-- Learned why `push_back()` has amortized O(1) complexity.
-- Reviewed the time complexity of common vector operations.
+- Created an integer frequency counter using `unordered_map<int, int>`.
+- Used array elements as keys and their occurrence counts as mapped values.
+- Practised `freq[num]++` to insert or increment frequencies.
+- Traversed map entries using iterators.
+- Accessed keys and mapped values using `it->first` and `it->second`.
 
-**2. `std::string`**
+**2. Finding the Highest Frequency**
 
-- Reviewed string declaration and initialization.
-- Practiced character access using indexing, `front()` and `back()`.
-- Implemented string modification using `append()` and `push_back()`.
-- Practiced `pop_back()`, `erase()` and `substr()`.
-- Used `find()` to locate substrings.
-- Understood the difference between `erase()` and `substr()`.
-- Learned that `find()` returns `string::npos` when a match is not found.
-- Practiced index-based string iteration.
-- Reviewed the time complexity of common string operations.
+- Implemented logic to track the maximum frequency.
+- Stored the corresponding element whenever a new maximum frequency was found.
+- Corrected an initial logic error that selected the largest key instead of the key with the highest frequency.
+- Handled empty-array input.
 
-**3. `std::pair`**
+**3. Complexity and Container Comparison**
 
-- Learned how pairs store two related values.
-- Practiced pair declaration and initialization.
-- Accessed values using `.first` and `.second`.
-- Implemented iteration over a `vector<pair<int, int>>`.
-- Calculated the sum of second values across pairs.
-- Connected pairs with common DSA use cases such as coordinates and value-index relationships.
+- Reviewed average-case O(1) lookup and insertion in `unordered_map`.
+- Understood that unordered map iteration does not guarantee sorted order.
+- Compared `unordered_map` with ordered `map`.
+- Learned how hash collisions are handled internally.
+- Reviewed average-case and worst-case complexity.
 
-**4. `std::stack`**
+**Implementation and Testing**
 
-- Reviewed LIFO (Last In, First Out) behavior.
-- Practiced declaration using `stack<int>`.
-- Implemented `push()`, `pop()` and `top()`.
-- Used `size()` and `empty()`.
-- Understood why stack does not provide indexing or normal iteration.
-- Practiced tracing stack operations and element order.
+Created and executed:
 
-**5. `std::queue`**
+- `unordered_map_frequency.cpp`
 
-- Reviewed FIFO (First In, First Out) behavior.
-- Practiced declaration using `queue<int>`.
-- Implemented `push()` and `pop()`.
-- Accessed elements using `front()` and `back()`.
-- Used `size()` and `empty()`.
-- Practiced tracing queue operations and element order.
-- Understood why queue does not provide indexing or normal iteration.
+Tested:
+- Repeated elements with different frequencies.
+- Elements with equal frequencies.
+- An empty input array.
 
-**Implementation and Practice**
-
-Created and executed five independent C++ practice programs:
-
-- `vector_practice.cpp`
-- `string_practice.cpp`
-- `pair_practice.cpp`
-- `stack_practice.cpp`
-- `queue_practice.cpp`
-
-All five programs were implemented and their outputs were checked successfully.
+All test cases produced the expected results.
 
 **Learning Outcome**
 
-- Practiced common STL declarations, operations and access patterns.
-- Developed an initial understanding of the time complexity of common operations.
-- Connected STL containers with their practical applications in DSA.
-- Reinforced the difference between sequential containers, pairs, and restricted-access containers such as stacks and queues.
+- Practised hash-map insertion, lookup and iteration.
+- Applied frequency counting to a practical problem.
+- Connected hashing concepts with DSA applications.
+- Reinforced the distinction between ordered and unordered associative containers.
 
-These topics have completed their initial guided practice. Independent problem-solving and retention will be reinforced through future DSA exercises.
+This was guided implementation and debugging practice. Independent reconstruction will be used to reinforce retention.
 
 ---
 
@@ -192,13 +164,13 @@ These topics have completed their initial guided practice. Independent problem-s
 
 For each topic:
 
-1. Understand the concept
-2. Reason about how it works
-3. Implement it independently
-4. Test and debug
-5. Review edge cases
-6. Reconstruct important concepts from memory
-7. Commit the work
+1. Understand the concept.
+2. Reason about how it works.
+3. Implement it independently.
+4. Test and debug.
+5. Review edge cases.
+6. Reconstruct important concepts from memory.
+7. Commit the work.
 
 The focus is on demonstrated understanding rather than simply completing topics.
 
